@@ -1,1 +1,1 @@
-{"builds":[{"chipFamily":"ESP32","parts":[{"offset":0,"path":"inkplate-frame-firmware.bin"}]}],"name":"Inkplate Frame","new_install_prompt_erase":true,"version":"1"}
+{"builds": [{"chipFamily": "ESP32", "parts": [{"offset": 0, "path": "inkplate-frame-firmware.bin"}]}], "name": "Inkplate Frame", "new_install_prompt_erase": true, "version": "2"}
